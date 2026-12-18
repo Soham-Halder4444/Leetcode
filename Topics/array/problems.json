@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T14:11:26.584Z",
+  "updatedAt": "2026-12-18T14:11:31.228Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1663,7 +1663,7 @@
           "filename": "1482-minimum-number-of-days-to-make-m-bouquets.cpp",
           "path": "1482-minimum-number-of-days-to-make-m-bouquets/1482-minimum-number-of-days-to-make-m-bouquets.cpp",
           "sha": "d2058f1d57e8823ce12d57dd26a1e7cca4586184",
-          "lastSyncedAt": "2026-11-16T18:05:14.275Z"
+          "lastSyncedAt": "2026-12-18T14:11:31.228Z"
         }
       ]
     },
