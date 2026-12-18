@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-16T18:17:41.496Z",
+  "updatedAt": "2026-12-18T13:41:38.128Z",
   "problems": [
     {
       "frontendId": "37",
@@ -44,6 +44,26 @@
           "path": "0054-spiral-matrix/0054-spiral-matrix.cpp",
           "sha": "f6cb17b7946be69a67caa02d7c34a2dc915f0776",
           "lastSyncedAt": "2026-11-16T18:08:13.618Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "63",
+      "title": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "problemName": "0063-unique-paths-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+      "folderPath": "0063-unique-paths-ii/",
+      "readmePath": "0063-unique-paths-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0063-unique-paths-ii.cpp",
+          "path": "0063-unique-paths-ii/0063-unique-paths-ii.cpp",
+          "sha": "bf66183463d7aa4776767b30b15329b4a5d3aadc",
+          "lastSyncedAt": "2026-12-18T13:41:38.128Z"
         }
       ]
     },
