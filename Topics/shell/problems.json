@@ -5,7 +5,7 @@
     "name": "Shell",
     "tagId": "61044"
   },
-  "updatedAt": "2026-11-16T18:18:36.892Z",
+  "updatedAt": "2026-12-18T13:49:49.222Z",
   "problems": [
     {
       "frontendId": "195",
@@ -23,7 +23,7 @@
           "filename": "0195-tenth-line.sh",
           "path": "0195-tenth-line/0195-tenth-line.sh",
           "sha": "8a7396d52241ac8f8c38faa9a136540e1f7e16ec",
-          "lastSyncedAt": "2026-11-16T18:18:36.892Z"
+          "lastSyncedAt": "2026-12-18T13:49:49.222Z"
         }
       ]
     }
