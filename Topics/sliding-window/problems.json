@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-18T13:59:53.798Z",
+  "updatedAt": "2026-12-18T14:00:02.324Z",
   "problems": [
     {
       "frontendId": "3",
@@ -143,7 +143,7 @@
           "filename": "1004-max-consecutive-ones-iii.cpp",
           "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.cpp",
           "sha": "669f04c33252f0ab089c60157f9ce3b8b660c9ee",
-          "lastSyncedAt": "2026-11-16T17:53:27.056Z"
+          "lastSyncedAt": "2026-12-18T14:00:02.324Z"
         }
       ]
     },
