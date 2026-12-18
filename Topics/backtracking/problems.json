@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-11-16T18:10:38.147Z",
+  "updatedAt": "2026-12-18T14:03:06.808Z",
   "problems": [
     {
       "frontendId": "17",
@@ -143,7 +143,7 @@
           "filename": "0078-subsets.cpp",
           "path": "0078-subsets/0078-subsets.cpp",
           "sha": "077e8905da03434a4575d63169e69db23cb7245b",
-          "lastSyncedAt": "2026-11-16T17:56:30.293Z"
+          "lastSyncedAt": "2026-12-18T14:03:06.808Z"
         }
       ]
     },
