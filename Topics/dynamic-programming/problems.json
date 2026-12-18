@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-18T13:43:34.854Z",
+  "updatedAt": "2026-12-18T13:43:39.912Z",
   "problems": [
     {
       "frontendId": "5",
@@ -103,7 +103,7 @@
           "filename": "0070-climbing-stairs.cpp",
           "path": "0070-climbing-stairs/0070-climbing-stairs.cpp",
           "sha": "cbb3a6ae1df6af4893d9b05291f32370a37df4eb",
-          "lastSyncedAt": "2026-12-18T13:33:58.299Z"
+          "lastSyncedAt": "2026-12-18T13:43:39.912Z"
         }
       ]
     },
