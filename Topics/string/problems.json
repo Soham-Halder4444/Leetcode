@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-18T14:10:27.786Z",
+  "updatedAt": "2026-12-18T14:10:32.878Z",
   "problems": [
     {
       "frontendId": "3",
@@ -523,7 +523,7 @@
           "filename": "1021-remove-outermost-parentheses.cpp",
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.cpp",
           "sha": "25e9f640c260eb0f4702365de8502ba09b404e73",
-          "lastSyncedAt": "2026-11-16T18:03:51.644Z"
+          "lastSyncedAt": "2026-12-18T14:10:32.878Z"
         }
       ]
     },
