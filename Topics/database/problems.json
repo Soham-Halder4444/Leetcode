@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-18T14:06:04.126Z",
+  "updatedAt": "2026-12-18T14:06:06.947Z",
   "problems": [
     {
       "frontendId": "176",
@@ -863,7 +863,7 @@
           "filename": "1729-find-followers-count.sql",
           "path": "1729-find-followers-count/1729-find-followers-count.sql",
           "sha": "bade1b4dcf22e28d58a10b0fb030783d61636122",
-          "lastSyncedAt": "2026-11-16T17:59:17.348Z"
+          "lastSyncedAt": "2026-12-18T14:06:06.947Z"
         }
       ]
     },
