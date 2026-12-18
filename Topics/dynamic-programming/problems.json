@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-18T15:34:11.908Z",
+  "updatedAt": "2026-12-18T15:57:44.842Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "0119-pascals-triangle-ii/0119-pascals-triangle-ii.cpp",
           "sha": "455d4aba0d0de699f40a0b94ccc70ac68d287aa0",
           "lastSyncedAt": "2026-12-18T14:13:16.191Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "120",
+      "title": "Triangle",
+      "slug": "triangle",
+      "problemName": "0120-triangle",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+      "folderPath": "0120-triangle/",
+      "readmePath": "0120-triangle/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0120-triangle.cpp",
+          "path": "0120-triangle/0120-triangle.cpp",
+          "sha": "5c24483dcbcd97fb873ec204643e5e6e2d22178b",
+          "lastSyncedAt": "2026-12-18T15:57:44.842Z"
         }
       ]
     },
