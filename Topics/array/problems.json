@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T13:57:38.645Z",
+  "updatedAt": "2026-12-18T13:58:28.267Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1363,7 +1363,7 @@
           "filename": "0846-hand-of-straights.cpp",
           "path": "0846-hand-of-straights/0846-hand-of-straights.cpp",
           "sha": "ec2af39e844dcb9a02191db14d9ba077e160f294",
-          "lastSyncedAt": "2026-11-16T17:52:04.054Z"
+          "lastSyncedAt": "2026-12-18T13:58:28.267Z"
         }
       ]
     },
