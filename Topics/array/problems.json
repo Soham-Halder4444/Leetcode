@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T14:11:50.272Z",
+  "updatedAt": "2026-12-18T14:11:55.913Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1183,7 +1183,7 @@
           "filename": "0540-single-element-in-a-sorted-array.cpp",
           "path": "0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.cpp",
           "sha": "962e316859154c3aa337d0c942a1fe9c4d2b8ee6",
-          "lastSyncedAt": "2026-11-16T18:05:50.746Z"
+          "lastSyncedAt": "2026-12-18T14:11:55.913Z"
         }
       ]
     },
