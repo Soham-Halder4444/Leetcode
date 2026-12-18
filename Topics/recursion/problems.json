@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-18T14:08:58.278Z",
+  "updatedAt": "2026-12-18T14:15:35.377Z",
   "problems": [
     {
       "frontendId": "2",
@@ -23,7 +23,7 @@
           "filename": "0002-add-two-numbers.cpp",
           "path": "0002-add-two-numbers/0002-add-two-numbers.cpp",
           "sha": "0d5a3214b851ea1dc9aa052210518a6ffc3f518d",
-          "lastSyncedAt": "2026-11-16T18:10:54.755Z"
+          "lastSyncedAt": "2026-12-18T14:15:35.377Z"
         }
       ]
     },
