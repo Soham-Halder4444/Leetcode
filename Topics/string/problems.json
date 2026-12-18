@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-18T14:09:56.200Z",
+  "updatedAt": "2026-12-18T14:10:02.524Z",
   "problems": [
     {
       "frontendId": "3",
@@ -503,7 +503,7 @@
           "filename": "0796-rotate-string.cpp",
           "path": "0796-rotate-string/0796-rotate-string.cpp",
           "sha": "bfc1e7a9de1e04f787d24210bc48b2a370b7c08f",
-          "lastSyncedAt": "2026-11-16T18:03:09.736Z"
+          "lastSyncedAt": "2026-12-18T14:10:02.524Z"
         }
       ]
     },
