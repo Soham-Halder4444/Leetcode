@@ -17,17 +17,16 @@ This repository contains my solutions to problems covering:
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 242 | 92 | 129 | 21 |
+| 245 | 92 | 132 | 21 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 37 days | 79 |
+| 1 days | 37 days | 80 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-16 | 1 |
 | 2026-09-17 | 1 |
 | 2026-09-26 | 1 |
 | 2026-10-11 | 1 |
@@ -40,29 +39,30 @@ This repository contains my solutions to problems covering:
 | 2026-11-12 | 4 |
 | 2026-11-13 | 1 |
 | 2026-11-15 | 4 |
-| 2026-11-16 | 1 |
+| 2026-11-16 | 2 |
+| 2026-12-18 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 92 | 38% |
-| Database | 50 | 21% |
-| Depth-First Search | 40 | 17% |
+| Array | 94 | 38% |
+| Database | 50 | 20% |
+| Depth-First Search | 40 | 16% |
 | Hash Table | 37 | 15% |
-| Binary Tree | 33 | 14% |
-| Tree | 33 | 14% |
+| Binary Tree | 33 | 13% |
+| Tree | 33 | 13% |
 | Breadth-First Search | 32 | 13% |
 | String | 31 | 13% |
-| Stack | 23 | 10% |
-| Two Pointers | 23 | 10% |
+| Stack | 23 | 9% |
+| Two Pointers | 23 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 92 |
+| [Array](Topics/array/) | 94 |
 | [Backtracking](Topics/backtracking/) | 10 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Biconnected Component](Topics/biconnected-component/) | 1 |
@@ -80,6 +80,7 @@ This repository contains my solutions to problems covering:
 | [Breadth-First Search](Topics/breadth-first-search/) | 32 |
 | [Bridge (Graph)](Topics/bridge-graph/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
+| [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 7 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 3 |
@@ -90,7 +91,7 @@ This repository contains my solutions to problems covering:
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 12 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 17 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 20 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
@@ -105,8 +106,8 @@ This repository contains my solutions to problems covering:
 | [Linked List](Topics/linked-list/) | 19 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 18 |
-| [Matrix](Topics/matrix/) | 18 |
+| [Math](Topics/math/) | 19 |
+| [Matrix](Topics/matrix/) | 19 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 3 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
