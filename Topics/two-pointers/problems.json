@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-18T14:08:02.291Z",
+  "updatedAt": "2026-12-18T14:08:14.370Z",
   "problems": [
     {
       "frontendId": "5",
@@ -423,7 +423,7 @@
           "filename": "2095-delete-the-middle-node-of-a-linked-list.cpp",
           "path": "2095-delete-the-middle-node-of-a-linked-list/2095-delete-the-middle-node-of-a-linked-list.cpp",
           "sha": "41db65781cd78a401875ff529890e4d37c622f6c",
-          "lastSyncedAt": "2026-11-16T18:01:23.787Z"
+          "lastSyncedAt": "2026-12-18T14:08:14.370Z"
         }
       ]
     },
