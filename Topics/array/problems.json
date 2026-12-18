@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T14:15:29.287Z",
+  "updatedAt": "2026-12-18T15:18:14.686Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1464,6 +1464,26 @@
           "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.cpp",
           "sha": "7d3f68ab265717e7fb4235314fbfa48f453a9700",
           "lastSyncedAt": "2026-12-18T13:59:44.760Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "931",
+      "title": "Minimum Falling Path Sum",
+      "slug": "minimum-falling-path-sum",
+      "problemName": "0931-minimum-falling-path-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-falling-path-sum/",
+      "folderPath": "0931-minimum-falling-path-sum/",
+      "readmePath": "0931-minimum-falling-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0931-minimum-falling-path-sum.cpp",
+          "path": "0931-minimum-falling-path-sum/0931-minimum-falling-path-sum.cpp",
+          "sha": "3d7cb0c6bb6c2208a5cef76a2d054843c98af1c2",
+          "lastSyncedAt": "2026-12-18T15:18:14.686Z"
         }
       ]
     },
