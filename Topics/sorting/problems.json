@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-18T13:34:13.794Z",
+  "updatedAt": "2026-12-18T13:43:47.319Z",
   "problems": [
     {
       "frontendId": "15",
@@ -83,7 +83,7 @@
           "filename": "0088-merge-sorted-array.cpp",
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.cpp",
           "sha": "c4bcba98c84cc582ef3208bc4c4540d6f68326ee",
-          "lastSyncedAt": "2026-12-18T13:34:05.406Z"
+          "lastSyncedAt": "2026-12-18T13:43:47.319Z"
         }
       ]
     },
