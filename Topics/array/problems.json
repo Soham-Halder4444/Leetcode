@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T13:34:29.064Z",
+  "updatedAt": "2026-12-18T13:41:38.128Z",
   "problems": [
     {
       "frontendId": "1",
@@ -344,6 +344,26 @@
           "path": "0056-merge-intervals/0056-merge-intervals.cpp",
           "sha": "442f60483d7b0518c4eacb155156c68a9ab57d14",
           "lastSyncedAt": "2026-11-16T18:07:14.092Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "63",
+      "title": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "problemName": "0063-unique-paths-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+      "folderPath": "0063-unique-paths-ii/",
+      "readmePath": "0063-unique-paths-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0063-unique-paths-ii.cpp",
+          "path": "0063-unique-paths-ii/0063-unique-paths-ii.cpp",
+          "sha": "bf66183463d7aa4776767b30b15329b4a5d3aadc",
+          "lastSyncedAt": "2026-12-18T13:41:38.128Z"
         }
       ]
     },
