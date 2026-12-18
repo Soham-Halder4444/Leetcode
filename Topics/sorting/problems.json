@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-18T13:58:39.220Z",
+  "updatedAt": "2026-12-18T14:08:02.291Z",
   "problems": [
     {
       "frontendId": "15",
@@ -103,7 +103,7 @@
           "filename": "0148-sort-list.cpp",
           "path": "0148-sort-list/0148-sort-list.cpp",
           "sha": "b71bb8364fe77da064fc1eb4ddb11f5390cc3d86",
-          "lastSyncedAt": "2026-11-16T18:01:11.604Z"
+          "lastSyncedAt": "2026-12-18T14:08:02.291Z"
         }
       ]
     },
