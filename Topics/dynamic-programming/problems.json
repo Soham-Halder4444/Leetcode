@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-18T13:46:05.376Z",
+  "updatedAt": "2026-12-18T13:46:19.405Z",
   "problems": [
     {
       "frontendId": "5",
@@ -403,7 +403,7 @@
           "filename": "1976-number-of-ways-to-arrive-at-destination.cpp",
           "path": "1976-number-of-ways-to-arrive-at-destination/1976-number-of-ways-to-arrive-at-destination.cpp",
           "sha": "8ae26313ec57d21df8edb764986a38d013521f2a",
-          "lastSyncedAt": "2026-11-16T18:15:04.780Z"
+          "lastSyncedAt": "2026-12-18T13:46:19.405Z"
         }
       ]
     }
