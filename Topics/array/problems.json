@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T14:11:36.983Z",
+  "updatedAt": "2026-12-18T14:11:50.272Z",
   "problems": [
     {
       "frontendId": "1",
@@ -803,7 +803,7 @@
           "filename": "0162-find-peak-element.cpp",
           "path": "0162-find-peak-element/0162-find-peak-element.cpp",
           "sha": "4aa140bb2fdd9ca13f9ec5992f9b76f4433971d5",
-          "lastSyncedAt": "2026-11-16T18:05:42.130Z"
+          "lastSyncedAt": "2026-12-18T14:11:50.272Z"
         }
       ]
     },
