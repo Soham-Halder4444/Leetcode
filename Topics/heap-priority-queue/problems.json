@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-18T13:58:39.220Z",
+  "updatedAt": "2026-12-18T13:58:51.381Z",
   "problems": [
     {
       "frontendId": "23",
@@ -23,7 +23,7 @@
           "filename": "0023-merge-k-sorted-lists.cpp",
           "path": "0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.cpp",
           "sha": "65b372ba38a0f3dd4fa5a69050ee192fd3fd4ade",
-          "lastSyncedAt": "2026-11-16T17:52:25.028Z"
+          "lastSyncedAt": "2026-12-18T13:58:51.381Z"
         }
       ]
     },
