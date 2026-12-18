@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-18T14:13:43.114Z",
+  "updatedAt": "2026-12-18T15:18:14.686Z",
   "problems": [
     {
       "frontendId": "37",
@@ -284,6 +284,26 @@
           "path": "0827-making-a-large-island/0827-making-a-large-island.cpp",
           "sha": "fa97424bbe409596097b87edb8d989350ef19467",
           "lastSyncedAt": "2026-12-18T13:44:10.897Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "931",
+      "title": "Minimum Falling Path Sum",
+      "slug": "minimum-falling-path-sum",
+      "problemName": "0931-minimum-falling-path-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-falling-path-sum/",
+      "folderPath": "0931-minimum-falling-path-sum/",
+      "readmePath": "0931-minimum-falling-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0931-minimum-falling-path-sum.cpp",
+          "path": "0931-minimum-falling-path-sum/0931-minimum-falling-path-sum.cpp",
+          "sha": "3d7cb0c6bb6c2208a5cef76a2d054843c98af1c2",
+          "lastSyncedAt": "2026-12-18T15:18:14.686Z"
         }
       ]
     },
