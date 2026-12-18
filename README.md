@@ -17,7 +17,7 @@ This repository contains my solutions to problems covering:
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 247 | 92 | 134 | 21 |
+| 248 | 92 | 135 | 21 |
 
 ## Activity
 
@@ -40,13 +40,13 @@ This repository contains my solutions to problems covering:
 | 2026-11-13 | 1 |
 | 2026-11-15 | 4 |
 | 2026-11-16 | 3 |
-| 2026-12-18 | 3 |
+| 2026-12-18 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 95 | 38% |
+| Array | 96 | 39% |
 | Database | 50 | 20% |
 | Depth-First Search | 40 | 16% |
 | Hash Table | 37 | 15% |
@@ -62,7 +62,7 @@ This repository contains my solutions to problems covering:
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 95 |
+| [Array](Topics/array/) | 96 |
 | [Backtracking](Topics/backtracking/) | 10 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Biconnected Component](Topics/biconnected-component/) | 1 |
@@ -91,7 +91,7 @@ This repository contains my solutions to problems covering:
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 12 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 21 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 22 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
