@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-18T13:33:58.299Z",
+  "updatedAt": "2026-12-18T13:41:38.128Z",
   "problems": [
     {
       "frontendId": "5",
@@ -64,6 +64,26 @@
           "path": "0062-unique-paths/0062-unique-paths.cpp",
           "sha": "f4d716c53c61b4ef918183ec2a5cbbcea6081985",
           "lastSyncedAt": "2026-12-18T13:33:37.029Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "63",
+      "title": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "problemName": "0063-unique-paths-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+      "folderPath": "0063-unique-paths-ii/",
+      "readmePath": "0063-unique-paths-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0063-unique-paths-ii.cpp",
+          "path": "0063-unique-paths-ii/0063-unique-paths-ii.cpp",
+          "sha": "bf66183463d7aa4776767b30b15329b4a5d3aadc",
+          "lastSyncedAt": "2026-12-18T13:41:38.128Z"
         }
       ]
     },
