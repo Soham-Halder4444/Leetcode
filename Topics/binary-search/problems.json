@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-18T13:44:24.846Z",
+  "updatedAt": "2026-12-18T13:45:31.644Z",
   "problems": [
     {
       "frontendId": "4",
@@ -283,7 +283,7 @@
           "filename": "0778-swim-in-rising-water.cpp",
           "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.cpp",
           "sha": "0ed996c14899ed4b969891376b9f562aab0b9aca",
-          "lastSyncedAt": "2026-11-16T18:14:17.583Z"
+          "lastSyncedAt": "2026-12-18T13:45:31.644Z"
         }
       ]
     },
