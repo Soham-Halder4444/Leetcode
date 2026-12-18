@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-18T14:10:56.756Z",
+  "updatedAt": "2026-12-18T14:11:03.842Z",
   "problems": [
     {
       "frontendId": "4",
@@ -223,7 +223,7 @@
           "filename": "0410-split-array-largest-sum.cpp",
           "path": "0410-split-array-largest-sum/0410-split-array-largest-sum.cpp",
           "sha": "42c82c1943ab0e4982e27c63066421b91f244a2d",
-          "lastSyncedAt": "2026-11-16T18:04:37.327Z"
+          "lastSyncedAt": "2026-12-18T14:11:03.842Z"
         }
       ]
     },
