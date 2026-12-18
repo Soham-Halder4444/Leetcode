@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-18T14:02:44.177Z",
+  "updatedAt": "2026-12-18T14:03:22.376Z",
   "problems": [
     {
       "frontendId": "2",
@@ -103,7 +103,7 @@
           "filename": "0029-divide-two-integers.cpp",
           "path": "0029-divide-two-integers/0029-divide-two-integers.cpp",
           "sha": "2b1d34f7e2002ced397ae31d09e41c2282ac0f3f",
-          "lastSyncedAt": "2026-11-16T17:56:45.987Z"
+          "lastSyncedAt": "2026-12-18T14:03:22.376Z"
         }
       ]
     },
