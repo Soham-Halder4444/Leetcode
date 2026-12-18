@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-18T13:44:24.846Z",
+  "updatedAt": "2026-12-18T14:12:16.695Z",
   "problems": [
     {
       "frontendId": "493",
@@ -23,7 +23,7 @@
           "filename": "0493-reverse-pairs.cpp",
           "path": "0493-reverse-pairs/0493-reverse-pairs.cpp",
           "sha": "99b4054a6d58dde94101178ca99137b43720b3ff",
-          "lastSyncedAt": "2026-11-16T18:06:23.601Z"
+          "lastSyncedAt": "2026-12-18T14:12:16.695Z"
         }
       ]
     },
