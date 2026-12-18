@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "combinatorics",
+    "name": "Combinatorics",
+    "tagId": "61056"
+  },
+  "updatedAt": "2026-12-18T13:33:37.029Z",
+  "problems": [
+    {
+      "frontendId": "62",
+      "title": "Unique Paths",
+      "slug": "unique-paths",
+      "problemName": "0062-unique-paths",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths/",
+      "folderPath": "0062-unique-paths/",
+      "readmePath": "0062-unique-paths/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0062-unique-paths.cpp",
+          "path": "0062-unique-paths/0062-unique-paths.cpp",
+          "sha": "f4d716c53c61b4ef918183ec2a5cbbcea6081985",
+          "lastSyncedAt": "2026-12-18T13:33:37.029Z"
+        }
+      ]
+    }
+  ]
+}
