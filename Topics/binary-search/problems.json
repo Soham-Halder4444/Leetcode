@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-18T14:11:31.228Z",
+  "updatedAt": "2026-12-18T14:11:36.983Z",
   "problems": [
     {
       "frontendId": "4",
@@ -303,7 +303,7 @@
           "filename": "0875-koko-eating-bananas.cpp",
           "path": "0875-koko-eating-bananas/0875-koko-eating-bananas.cpp",
           "sha": "8acc3ac487911095fc201561b7fdce53fd503956",
-          "lastSyncedAt": "2026-11-16T18:05:22.774Z"
+          "lastSyncedAt": "2026-12-18T14:11:36.983Z"
         }
       ]
     },
