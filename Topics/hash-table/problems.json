@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T09:36:46.543Z",
+  "updatedAt": "2026-12-21T09:36:56.168Z",
   "problems": [
     {
       "frontendId": "1",
@@ -703,7 +703,7 @@
           "filename": "1358-number-of-substrings-containing-all-three-characters.cpp",
           "path": "1358-number-of-substrings-containing-all-three-characters/1358-number-of-substrings-containing-all-three-characters.cpp",
           "sha": "47c81897da63e6f386b2df26012b8017e9dee722",
-          "lastSyncedAt": "2026-12-18T13:59:21.824Z"
+          "lastSyncedAt": "2026-12-21T09:36:56.168Z"
         }
       ]
     },
