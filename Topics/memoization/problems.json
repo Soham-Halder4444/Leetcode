@@ -5,7 +5,7 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-12-18T13:43:39.912Z",
+  "updatedAt": "2026-12-21T09:21:02.142Z",
   "problems": [
     {
       "frontendId": "70",
@@ -23,7 +23,7 @@
           "filename": "0070-climbing-stairs.cpp",
           "path": "0070-climbing-stairs/0070-climbing-stairs.cpp",
           "sha": "cbb3a6ae1df6af4893d9b05291f32370a37df4eb",
-          "lastSyncedAt": "2026-12-18T13:43:39.912Z"
+          "lastSyncedAt": "2026-12-21T09:21:02.142Z"
         }
       ]
     }
