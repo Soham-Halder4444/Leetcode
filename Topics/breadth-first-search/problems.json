@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-21T09:31:07.704Z",
+  "updatedAt": "2026-12-21T09:31:52.645Z",
   "problems": [
     {
       "frontendId": "100",
@@ -343,7 +343,7 @@
           "filename": "0662-maximum-width-of-binary-tree.cpp",
           "path": "0662-maximum-width-of-binary-tree/0662-maximum-width-of-binary-tree.cpp",
           "sha": "e5f813feb85b4ea56e92c9a98b193a9d996beaf0",
-          "lastSyncedAt": "2026-12-18T13:54:01.998Z"
+          "lastSyncedAt": "2026-12-21T09:31:52.645Z"
         }
       ]
     },
