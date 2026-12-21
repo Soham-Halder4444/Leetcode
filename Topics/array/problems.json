@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:36:46.543Z",
+  "updatedAt": "2026-12-21T09:37:03.667Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1663,7 +1663,7 @@
           "filename": "1248-count-number-of-nice-subarrays.cpp",
           "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.cpp",
           "sha": "fa526e4c57fe6365a5d1b48237ab01d98b92f5d3",
-          "lastSyncedAt": "2026-12-18T13:59:30.479Z"
+          "lastSyncedAt": "2026-12-21T09:37:03.667Z"
         }
       ]
     },
