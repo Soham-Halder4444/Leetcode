@@ -5,7 +5,7 @@
     "name": "Bellman–Ford Algorithm",
     "tagId": "81533"
   },
-  "updatedAt": "2026-12-18T13:46:05.376Z",
+  "updatedAt": "2026-12-21T09:23:41.519Z",
   "problems": [
     {
       "frontendId": "1334",
@@ -23,7 +23,7 @@
           "filename": "1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance.cpp",
           "path": "1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance.cpp",
           "sha": "4af0765cf6b74047005367a037ef2b480e611ffe",
-          "lastSyncedAt": "2026-12-18T13:46:05.376Z"
+          "lastSyncedAt": "2026-12-21T09:23:41.519Z"
         }
       ]
     }
