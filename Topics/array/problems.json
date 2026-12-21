@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:40:56.299Z",
+  "updatedAt": "2026-12-21T09:41:13.125Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0051-n-queens.cpp",
           "path": "0051-n-queens/0051-n-queens.cpp",
           "sha": "ec86550535f85de0d90b8775a1d34e70bbcadf61",
-          "lastSyncedAt": "2026-12-18T14:03:47.287Z"
+          "lastSyncedAt": "2026-12-21T09:41:13.125Z"
         }
       ]
     },
