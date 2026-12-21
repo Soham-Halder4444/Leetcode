@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-21T09:38:42.679Z",
+  "updatedAt": "2026-12-21T09:38:52.830Z",
   "problems": [
     {
       "frontendId": "84",
@@ -183,7 +183,7 @@
           "filename": "2104-sum-of-subarray-ranges.cpp",
           "path": "2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.cpp",
           "sha": "4813ec9e7c978d2a1d6b5cf884cf20a3a2ade16f",
-          "lastSyncedAt": "2026-12-18T14:01:26.691Z"
+          "lastSyncedAt": "2026-12-21T09:38:52.830Z"
         }
       ]
     }
