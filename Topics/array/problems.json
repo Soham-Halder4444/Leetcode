@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:41:53.035Z",
+  "updatedAt": "2026-12-21T09:45:01.106Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1684,6 +1684,26 @@
           "path": "1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.cpp",
           "sha": "f73bf4caf5617cf0966ec55c840ddd5194f4d71f",
           "lastSyncedAt": "2026-12-18T14:11:26.584Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1463",
+      "title": "Cherry Pickup II",
+      "slug": "cherry-pickup-ii",
+      "problemName": "1463-cherry-pickup-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/cherry-pickup-ii/",
+      "folderPath": "1463-cherry-pickup-ii/",
+      "readmePath": "1463-cherry-pickup-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1463-cherry-pickup-ii.cpp",
+          "path": "1463-cherry-pickup-ii/1463-cherry-pickup-ii.cpp",
+          "sha": "36a04dfb4877ce52d0d93d66deb4b77eb7d1ea7e",
+          "lastSyncedAt": "2026-12-21T09:45:01.106Z"
         }
       ]
     },
