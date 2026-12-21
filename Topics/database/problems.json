@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-21T09:43:13.010Z",
+  "updatedAt": "2026-12-21T09:43:16.086Z",
   "problems": [
     {
       "frontendId": "176",
@@ -883,7 +883,7 @@
           "filename": "1731-the-number-of-employees-which-report-to-each-employee.sql",
           "path": "1731-the-number-of-employees-which-report-to-each-employee/1731-the-number-of-employees-which-report-to-each-employee.sql",
           "sha": "95193ca917134d8d4374e2006fc2713099ef4f03",
-          "lastSyncedAt": "2026-12-18T14:05:56.600Z"
+          "lastSyncedAt": "2026-12-21T09:43:16.086Z"
         }
       ]
     },
