@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T09:34:51.948Z",
+  "updatedAt": "2026-12-21T09:35:07.206Z",
   "problems": [
     {
       "frontendId": "15",
@@ -223,7 +223,7 @@
           "filename": "0347-top-k-frequent-elements.cpp",
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp",
           "sha": "0aa367ef87cd108808f3da359a40c64ac0b938b5",
-          "lastSyncedAt": "2026-12-18T13:57:38.645Z"
+          "lastSyncedAt": "2026-12-21T09:35:07.206Z"
         }
       ]
     },
