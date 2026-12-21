@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-21T09:41:19.981Z",
+  "updatedAt": "2026-12-21T09:45:01.106Z",
   "problems": [
     {
       "frontendId": "37",
@@ -364,6 +364,26 @@
           "path": "1091-shortest-path-in-binary-matrix/1091-shortest-path-in-binary-matrix.cpp",
           "sha": "e2fdbebe6b2c3a4f078c1af4f332a3b9b592973b",
           "lastSyncedAt": "2026-12-21T09:24:38.867Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1463",
+      "title": "Cherry Pickup II",
+      "slug": "cherry-pickup-ii",
+      "problemName": "1463-cherry-pickup-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/cherry-pickup-ii/",
+      "folderPath": "1463-cherry-pickup-ii/",
+      "readmePath": "1463-cherry-pickup-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1463-cherry-pickup-ii.cpp",
+          "path": "1463-cherry-pickup-ii/1463-cherry-pickup-ii.cpp",
+          "sha": "36a04dfb4877ce52d0d93d66deb4b77eb7d1ea7e",
+          "lastSyncedAt": "2026-12-21T09:45:01.106Z"
         }
       ]
     },
