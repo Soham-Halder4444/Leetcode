@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-21T09:26:57.662Z",
+  "updatedAt": "2026-12-21T09:51:33.425Z",
   "problems": [
     {
       "frontendId": "128",
@@ -23,7 +23,7 @@
           "filename": "0128-longest-consecutive-sequence.cpp",
           "path": "0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.cpp",
           "sha": "61cef46c0e18fdee7eb27760ce2140e1b6d6fbbe",
-          "lastSyncedAt": "2026-12-18T14:13:51.121Z"
+          "lastSyncedAt": "2026-12-21T09:51:33.425Z"
         }
       ]
     },
