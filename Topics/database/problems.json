@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-21T09:42:15.659Z",
+  "updatedAt": "2026-12-21T09:42:19.351Z",
   "problems": [
     {
       "frontendId": "176",
@@ -63,7 +63,7 @@
           "filename": "0185-department-top-three-salaries.sql",
           "path": "0185-department-top-three-salaries/0185-department-top-three-salaries.sql",
           "sha": "54a91878ccec3f4466a49c0970d1052831f9fc63",
-          "lastSyncedAt": "2026-12-18T14:04:53.496Z"
+          "lastSyncedAt": "2026-12-21T09:42:19.351Z"
         }
       ]
     },
