@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-21T09:36:46.543Z",
+  "updatedAt": "2026-12-21T09:46:32.642Z",
   "problems": [
     {
       "frontendId": "169",
@@ -143,7 +143,7 @@
           "filename": "1781-sum-of-beauty-of-all-substrings.cpp",
           "path": "1781-sum-of-beauty-of-all-substrings/1781-sum-of-beauty-of-all-substrings.cpp",
           "sha": "1e65996520791ea7520c51c7fb1bfa1d83ceda9e",
-          "lastSyncedAt": "2026-12-18T14:09:07.105Z"
+          "lastSyncedAt": "2026-12-21T09:46:32.642Z"
         }
       ]
     }
