@@ -17,17 +17,16 @@ This repository contains my solutions to problems covering:
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 248 | 92 | 135 | 21 |
+| 249 | 92 | 135 | 22 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 37 days | 80 |
+| 1 days | 37 days | 81 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-17 | 1 |
 | 2026-09-26 | 1 |
 | 2026-10-11 | 1 |
 | 2026-10-12 | 7 |
@@ -41,28 +40,29 @@ This repository contains my solutions to problems covering:
 | 2026-11-15 | 4 |
 | 2026-11-16 | 3 |
 | 2026-12-18 | 4 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 96 | 39% |
+| Array | 97 | 39% |
 | Database | 50 | 20% |
 | Depth-First Search | 40 | 16% |
 | Hash Table | 37 | 15% |
 | Binary Tree | 33 | 13% |
 | Tree | 33 | 13% |
 | Breadth-First Search | 32 | 13% |
-| String | 31 | 13% |
+| String | 31 | 12% |
+| Dynamic Programming | 23 | 9% |
 | Stack | 23 | 9% |
-| Two Pointers | 23 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 96 |
+| [Array](Topics/array/) | 97 |
 | [Backtracking](Topics/backtracking/) | 10 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Biconnected Component](Topics/biconnected-component/) | 1 |
@@ -91,7 +91,7 @@ This repository contains my solutions to problems covering:
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 12 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 22 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 23 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
@@ -107,7 +107,7 @@ This repository contains my solutions to problems covering:
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 19 |
-| [Matrix](Topics/matrix/) | 20 |
+| [Matrix](Topics/matrix/) | 21 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 3 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
