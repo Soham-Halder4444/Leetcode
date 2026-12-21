@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-21T09:21:35.456Z",
+  "updatedAt": "2026-12-21T09:22:33.454Z",
   "problems": [
     {
       "frontendId": "100",
@@ -363,7 +363,7 @@
           "filename": "0721-accounts-merge.cpp",
           "path": "0721-accounts-merge/0721-accounts-merge.cpp",
           "sha": "8ba6f627efdbbcb0925ccd8ea748708081c2862f",
-          "lastSyncedAt": "2026-12-18T13:45:05.616Z"
+          "lastSyncedAt": "2026-12-21T09:22:33.454Z"
         }
       ]
     },
