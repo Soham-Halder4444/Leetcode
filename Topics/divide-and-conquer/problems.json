@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-21T09:48:33.532Z",
+  "updatedAt": "2026-12-21T09:49:54.525Z",
   "problems": [
     {
       "frontendId": "4",
@@ -243,7 +243,7 @@
           "filename": "0493-reverse-pairs.cpp",
           "path": "0493-reverse-pairs/0493-reverse-pairs.cpp",
           "sha": "99b4054a6d58dde94101178ca99137b43720b3ff",
-          "lastSyncedAt": "2026-12-18T14:12:16.695Z"
+          "lastSyncedAt": "2026-12-21T09:49:54.525Z"
         }
       ]
     }
