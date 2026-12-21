@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T09:50:42.658Z",
+  "updatedAt": "2026-12-21T09:50:50.158Z",
   "problems": [
     {
       "frontendId": "15",
@@ -23,7 +23,7 @@
           "filename": "0015-3sum.cpp",
           "path": "0015-3sum/0015-3sum.cpp",
           "sha": "af7c7b0f656b31754ce6ac2590ef1ad29d59297b",
-          "lastSyncedAt": "2026-12-18T14:13:09.432Z"
+          "lastSyncedAt": "2026-12-21T09:50:50.158Z"
         }
       ]
     },
