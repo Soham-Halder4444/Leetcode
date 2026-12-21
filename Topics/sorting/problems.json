@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T09:32:35.441Z",
+  "updatedAt": "2026-12-21T09:34:51.948Z",
   "problems": [
     {
       "frontendId": "15",
@@ -263,7 +263,7 @@
           "filename": "0455-assign-cookies.cpp",
           "path": "0455-assign-cookies/0455-assign-cookies.cpp",
           "sha": "90dabd155a0946258edbc0eef7965c83841ffbed",
-          "lastSyncedAt": "2026-12-18T13:57:26.007Z"
+          "lastSyncedAt": "2026-12-21T09:34:51.948Z"
         }
       ]
     },
