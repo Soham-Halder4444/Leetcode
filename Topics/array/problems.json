@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:33:44.460Z",
+  "updatedAt": "2026-12-21T09:34:46.419Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1403,7 +1403,7 @@
           "filename": "0860-lemonade-change.cpp",
           "path": "0860-lemonade-change/0860-lemonade-change.cpp",
           "sha": "e6c519c01591e60e752987a5d1263cc01d0964ea",
-          "lastSyncedAt": "2026-12-18T13:57:20.195Z"
+          "lastSyncedAt": "2026-12-21T09:34:46.419Z"
         }
       ]
     },
