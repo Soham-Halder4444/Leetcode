@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T09:37:24.577Z",
+  "updatedAt": "2026-12-21T09:37:42.448Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0003-longest-substring-without-repeating-characters.cpp",
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp",
           "sha": "c7a667e00efb0028441f4b7e2e94660ed3c8a405",
-          "lastSyncedAt": "2026-12-18T14:00:14.370Z"
+          "lastSyncedAt": "2026-12-21T09:37:42.448Z"
         }
       ]
     },
