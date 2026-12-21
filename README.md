@@ -17,16 +17,17 @@ This repository contains my solutions to problems covering:
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 249 | 92 | 135 | 22 |
+| 248 | 92 | 135 | 21 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 37 days | 81 |
+| 0 days | 37 days | 80 |
 
 | Date | Problems |
 | --- | ---: |
+| 2026-09-17 | 1 |
 | 2026-09-26 | 1 |
 | 2026-10-11 | 1 |
 | 2026-10-12 | 7 |
@@ -40,22 +41,21 @@ This repository contains my solutions to problems covering:
 | 2026-11-15 | 4 |
 | 2026-11-16 | 3 |
 | 2026-12-18 | 4 |
-| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 97 | 39% |
+| Array | 96 | 39% |
 | Database | 50 | 20% |
 | Depth-First Search | 40 | 16% |
 | Hash Table | 37 | 15% |
 | Binary Tree | 33 | 13% |
 | Tree | 33 | 13% |
 | Breadth-First Search | 32 | 13% |
-| String | 31 | 12% |
-| Dynamic Programming | 23 | 9% |
+| String | 31 | 13% |
 | Stack | 23 | 9% |
+| Two Pointers | 23 | 9% |
 
 ## Topics
 
