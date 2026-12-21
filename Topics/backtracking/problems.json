@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-21T09:42:04.908Z",
+  "updatedAt": "2026-12-21T09:53:02.291Z",
   "problems": [
     {
       "frontendId": "17",
@@ -83,7 +83,7 @@
           "filename": "0039-combination-sum.cpp",
           "path": "0039-combination-sum/0039-combination-sum.cpp",
           "sha": "bcd466205b89c77ebc5248bdb64e7e897801ec4b",
-          "lastSyncedAt": "2026-12-18T14:15:22.865Z"
+          "lastSyncedAt": "2026-12-21T09:53:02.291Z"
         }
       ]
     },
