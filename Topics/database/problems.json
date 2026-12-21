@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-21T09:43:41.748Z",
+  "updatedAt": "2026-12-21T09:43:44.429Z",
   "problems": [
     {
       "frontendId": "176",
@@ -503,7 +503,7 @@
           "filename": "1174-immediate-food-delivery-ii.sql",
           "path": "1174-immediate-food-delivery-ii/1174-immediate-food-delivery-ii.sql",
           "sha": "38420fb66453a293a69e59d3fe9832bf9415cd33",
-          "lastSyncedAt": "2026-12-18T14:06:25.759Z"
+          "lastSyncedAt": "2026-12-21T09:43:44.429Z"
         }
       ]
     },
