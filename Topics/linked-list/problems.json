@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-21T09:42:02.044Z",
+  "updatedAt": "2026-12-21T09:44:59.632Z",
   "problems": [
     {
       "frontendId": "2",
@@ -183,7 +183,7 @@
           "filename": "0138-copy-list-with-random-pointer.cpp",
           "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.cpp",
           "sha": "ce96c621b5e0e9221da643eaef4e4cb9cfac04ba",
-          "lastSyncedAt": "2026-12-18T14:07:40.507Z"
+          "lastSyncedAt": "2026-12-21T09:44:59.632Z"
         }
       ]
     },
