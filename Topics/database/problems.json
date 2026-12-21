@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-21T09:44:11.277Z",
+  "updatedAt": "2026-12-21T09:44:14.182Z",
   "problems": [
     {
       "frontendId": "176",
@@ -163,7 +163,7 @@
           "filename": "0577-employee-bonus.sql",
           "path": "0577-employee-bonus/0577-employee-bonus.sql",
           "sha": "25dabc1e8706e14f96bb4abb5ed232a1a9d82914",
-          "lastSyncedAt": "2026-12-18T14:06:57.520Z"
+          "lastSyncedAt": "2026-12-21T09:44:14.182Z"
         }
       ]
     },
