@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T09:50:57.449Z",
+  "updatedAt": "2026-12-21T09:51:03.413Z",
   "problems": [
     {
       "frontendId": "5",
@@ -143,7 +143,7 @@
           "filename": "0118-pascals-triangle.cpp",
           "path": "0118-pascals-triangle/0118-pascals-triangle.cpp",
           "sha": "c3ab2e4f83b07eced1971659198b192f34d09bca",
-          "lastSyncedAt": "2026-12-18T14:13:21.681Z"
+          "lastSyncedAt": "2026-12-21T09:51:03.413Z"
         }
       ]
     },
