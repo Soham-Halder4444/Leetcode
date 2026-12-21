@@ -5,7 +5,7 @@
     "name": "Newton's Method",
     "tagId": "95680"
   },
-  "updatedAt": "2026-12-18T14:11:42.201Z",
+  "updatedAt": "2026-12-21T09:49:20.083Z",
   "problems": [
     {
       "frontendId": "69",
@@ -23,7 +23,7 @@
           "filename": "0069-sqrtx.cpp",
           "path": "0069-sqrtx/0069-sqrtx.cpp",
           "sha": "a97c835a1c8c7fc96023221161fcf4192991587d",
-          "lastSyncedAt": "2026-12-18T14:11:42.201Z"
+          "lastSyncedAt": "2026-12-21T09:49:20.083Z"
         }
       ]
     }
