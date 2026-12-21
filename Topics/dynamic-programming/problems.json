@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T09:45:01.106Z",
+  "updatedAt": "2026-12-21T09:46:41.324Z",
   "problems": [
     {
       "frontendId": "5",
@@ -23,7 +23,7 @@
           "filename": "0005-longest-palindromic-substring.cpp",
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp",
           "sha": "d697e88c8fa9bd321fd8d51905e5ec74c108d102",
-          "lastSyncedAt": "2026-12-18T14:09:15.308Z"
+          "lastSyncedAt": "2026-12-21T09:46:41.324Z"
         }
       ]
     },
