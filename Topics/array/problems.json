@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:48:14.775Z",
+  "updatedAt": "2026-12-21T09:48:25.705Z",
   "problems": [
     {
       "frontendId": "1",
@@ -423,7 +423,7 @@
           "filename": "0074-search-a-2d-matrix.cpp",
           "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.cpp",
           "sha": "76d5d098c4040ff36c974e08a835ae1958127897",
-          "lastSyncedAt": "2026-12-18T14:10:50.817Z"
+          "lastSyncedAt": "2026-12-21T09:48:25.705Z"
         }
       ]
     },
