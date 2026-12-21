@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-21T10:02:04.414Z",
+  "updatedAt": "2026-12-21T11:35:46.535Z",
   "problems": [
     {
       "frontendId": "37",
@@ -364,6 +364,26 @@
           "path": "1091-shortest-path-in-binary-matrix/1091-shortest-path-in-binary-matrix.cpp",
           "sha": "e2fdbebe6b2c3a4f078c1af4f332a3b9b592973b",
           "lastSyncedAt": "2026-12-21T09:24:38.867Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1277",
+      "title": "Count Square Submatrices with All Ones",
+      "slug": "count-square-submatrices-with-all-ones",
+      "problemName": "1277-count-square-submatrices-with-all-ones",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
+      "folderPath": "1277-count-square-submatrices-with-all-ones/",
+      "readmePath": "1277-count-square-submatrices-with-all-ones/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1277-count-square-submatrices-with-all-ones.cpp",
+          "path": "1277-count-square-submatrices-with-all-ones/1277-count-square-submatrices-with-all-ones.cpp",
+          "sha": "e8f5c7cb0a6ed3833d5e12545423ce1a4434e3fa",
+          "lastSyncedAt": "2026-12-21T11:35:46.535Z"
         }
       ]
     },
