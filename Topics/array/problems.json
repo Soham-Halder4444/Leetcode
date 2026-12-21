@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:36:09.986Z",
+  "updatedAt": "2026-12-21T09:36:46.543Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1523,7 +1523,7 @@
           "filename": "0992-subarrays-with-k-different-integers.cpp",
           "path": "0992-subarrays-with-k-different-integers/0992-subarrays-with-k-different-integers.cpp",
           "sha": "b7c3eef5ab3c98a8a0b7dca694adc681cd4aa443",
-          "lastSyncedAt": "2026-12-18T13:59:12.109Z"
+          "lastSyncedAt": "2026-12-21T09:36:46.543Z"
         }
       ]
     },
