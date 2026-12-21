@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:24:38.867Z",
+  "updatedAt": "2026-12-21T09:25:51.387Z",
   "problems": [
     {
       "frontendId": "1",
@@ -743,7 +743,7 @@
           "filename": "0130-surrounded-regions.cpp",
           "path": "0130-surrounded-regions/0130-surrounded-regions.cpp",
           "sha": "b2439a4d7e278d14493e9edf6a92b5de9803232e",
-          "lastSyncedAt": "2026-12-18T13:48:04.869Z"
+          "lastSyncedAt": "2026-12-21T09:25:51.387Z"
         }
       ]
     },
