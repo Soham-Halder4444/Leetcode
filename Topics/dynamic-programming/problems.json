@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T09:42:04.908Z",
+  "updatedAt": "2026-12-21T09:45:01.106Z",
   "problems": [
     {
       "frontendId": "5",
@@ -424,6 +424,26 @@
           "path": "1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance.cpp",
           "sha": "4af0765cf6b74047005367a037ef2b480e611ffe",
           "lastSyncedAt": "2026-12-21T09:23:41.519Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1463",
+      "title": "Cherry Pickup II",
+      "slug": "cherry-pickup-ii",
+      "problemName": "1463-cherry-pickup-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/cherry-pickup-ii/",
+      "folderPath": "1463-cherry-pickup-ii/",
+      "readmePath": "1463-cherry-pickup-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1463-cherry-pickup-ii.cpp",
+          "path": "1463-cherry-pickup-ii/1463-cherry-pickup-ii.cpp",
+          "sha": "36a04dfb4877ce52d0d93d66deb4b77eb7d1ea7e",
+          "lastSyncedAt": "2026-12-21T09:45:01.106Z"
         }
       ]
     },
