@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T09:49:20.083Z",
+  "updatedAt": "2026-12-21T09:49:29.368Z",
   "problems": [
     {
       "frontendId": "4",
@@ -163,7 +163,7 @@
           "filename": "0162-find-peak-element.cpp",
           "path": "0162-find-peak-element/0162-find-peak-element.cpp",
           "sha": "4aa140bb2fdd9ca13f9ec5992f9b76f4433971d5",
-          "lastSyncedAt": "2026-12-18T14:11:50.272Z"
+          "lastSyncedAt": "2026-12-21T09:49:29.368Z"
         }
       ]
     },
