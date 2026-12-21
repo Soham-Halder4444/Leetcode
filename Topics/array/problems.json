@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T15:57:44.842Z",
+  "updatedAt": "2026-12-21T09:20:21.178Z",
   "problems": [
     {
       "frontendId": "1",
@@ -663,7 +663,7 @@
           "filename": "0120-triangle.cpp",
           "path": "0120-triangle/0120-triangle.cpp",
           "sha": "5c24483dcbcd97fb873ec204643e5e6e2d22178b",
-          "lastSyncedAt": "2026-12-18T15:57:44.842Z"
+          "lastSyncedAt": "2026-12-21T09:20:21.178Z"
         }
       ]
     },
