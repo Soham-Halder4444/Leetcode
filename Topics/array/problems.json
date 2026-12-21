@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:49:44.877Z",
+  "updatedAt": "2026-12-21T09:49:49.252Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1903,7 +1903,7 @@
           "filename": "3940-limit-occurrences-in-sorted-array.cpp",
           "path": "3940-limit-occurrences-in-sorted-array/3940-limit-occurrences-in-sorted-array.cpp",
           "sha": "670985d735aa8fa039fa7aca54f71d8f7c9a48dd",
-          "lastSyncedAt": "2026-12-18T14:12:11.095Z"
+          "lastSyncedAt": "2026-12-21T09:49:49.252Z"
         }
       ]
     },
