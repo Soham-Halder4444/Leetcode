@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T09:20:52.250Z",
+  "updatedAt": "2026-12-21T09:20:57.542Z",
   "problems": [
     {
       "frontendId": "5",
@@ -263,7 +263,7 @@
           "filename": "0198-house-robber.cpp",
           "path": "0198-house-robber/0198-house-robber.cpp",
           "sha": "92931642ff0163331818d73e2b69be5287007728",
-          "lastSyncedAt": "2026-12-18T13:43:34.854Z"
+          "lastSyncedAt": "2026-12-21T09:20:57.542Z"
         }
       ]
     },
