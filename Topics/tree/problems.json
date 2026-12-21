@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-21T09:28:28.073Z",
+  "updatedAt": "2026-12-21T09:28:37.663Z",
   "problems": [
     {
       "frontendId": "94",
@@ -483,7 +483,7 @@
           "filename": "0450-delete-node-in-a-bst.cpp",
           "path": "0450-delete-node-in-a-bst/0450-delete-node-in-a-bst.cpp",
           "sha": "be25454fc393a12a14b8419ddf25457fe300fedf",
-          "lastSyncedAt": "2026-12-18T13:50:43.736Z"
+          "lastSyncedAt": "2026-12-21T09:28:37.663Z"
         }
       ]
     },
