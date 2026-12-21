@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T09:26:04.597Z",
+  "updatedAt": "2026-12-21T09:34:32.809Z",
   "problems": [
     {
       "frontendId": "5",
@@ -343,7 +343,7 @@
           "filename": "0678-valid-parenthesis-string.cpp",
           "path": "0678-valid-parenthesis-string/0678-valid-parenthesis-string.cpp",
           "sha": "5018c6788eae7e560d71220ac875e1afc1107aa3",
-          "lastSyncedAt": "2026-12-18T13:57:07.448Z"
+          "lastSyncedAt": "2026-12-21T09:34:32.809Z"
         }
       ]
     },
