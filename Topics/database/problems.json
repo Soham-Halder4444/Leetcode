@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-21T09:44:17.361Z",
+  "updatedAt": "2026-12-21T09:44:21.116Z",
   "problems": [
     {
       "frontendId": "176",
@@ -103,7 +103,7 @@
           "filename": "0197-rising-temperature.sql",
           "path": "0197-rising-temperature/0197-rising-temperature.sql",
           "sha": "dd523ef234922216b07db34189422f6c07e76e4c",
-          "lastSyncedAt": "2026-12-18T14:07:03.093Z"
+          "lastSyncedAt": "2026-12-21T09:44:21.116Z"
         }
       ]
     },
