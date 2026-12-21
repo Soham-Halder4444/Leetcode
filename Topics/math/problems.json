@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T09:33:09.438Z",
+  "updatedAt": "2026-12-21T09:33:39.135Z",
   "problems": [
     {
       "frontendId": "2",
@@ -383,7 +383,7 @@
           "filename": "4034-minimum-bishop-moves-to-reach-target.cpp",
           "path": "4034-minimum-bishop-moves-to-reach-target/4034-minimum-bishop-moves-to-reach-target.cpp",
           "sha": "c99bb4f1c2ba1fe2f5cee0c3842dfa99223a6c2d",
-          "lastSyncedAt": "2026-12-18T13:56:02.218Z"
+          "lastSyncedAt": "2026-12-21T09:33:39.135Z"
         }
       ]
     }
