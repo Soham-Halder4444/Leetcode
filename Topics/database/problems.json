@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-21T09:43:16.086Z",
+  "updatedAt": "2026-12-21T09:43:20.899Z",
   "problems": [
     {
       "frontendId": "176",
@@ -363,7 +363,7 @@
           "filename": "1045-customers-who-bought-all-products.sql",
           "path": "1045-customers-who-bought-all-products/1045-customers-who-bought-all-products.sql",
           "sha": "66627a66a74d86f3f39e76454225301839142135",
-          "lastSyncedAt": "2026-12-18T14:05:59.410Z"
+          "lastSyncedAt": "2026-12-21T09:43:20.899Z"
         }
       ]
     },
