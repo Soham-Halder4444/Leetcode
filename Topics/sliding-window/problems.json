@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-18T14:00:34.880Z",
+  "updatedAt": "2026-12-21T09:36:37.836Z",
   "problems": [
     {
       "frontendId": "3",
@@ -43,7 +43,7 @@
           "filename": "0076-minimum-window-substring.cpp",
           "path": "0076-minimum-window-substring/0076-minimum-window-substring.cpp",
           "sha": "aa1e92474605e735902d8f036212ec1043da2e2f",
-          "lastSyncedAt": "2026-12-18T13:59:04.546Z"
+          "lastSyncedAt": "2026-12-21T09:36:37.836Z"
         }
       ]
     },
