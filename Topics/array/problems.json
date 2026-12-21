@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:48:59.246Z",
+  "updatedAt": "2026-12-21T09:49:04.872Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1683,7 +1683,7 @@
           "filename": "1283-find-the-smallest-divisor-given-a-threshold.cpp",
           "path": "1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.cpp",
           "sha": "f73bf4caf5617cf0966ec55c840ddd5194f4d71f",
-          "lastSyncedAt": "2026-12-18T14:11:26.584Z"
+          "lastSyncedAt": "2026-12-21T09:49:04.872Z"
         }
       ]
     },
