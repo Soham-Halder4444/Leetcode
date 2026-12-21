@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-21T09:27:27.931Z",
+  "updatedAt": "2026-12-21T09:27:48.197Z",
   "problems": [
     {
       "frontendId": "94",
@@ -263,7 +263,7 @@
           "filename": "0112-path-sum.cpp",
           "path": "0112-path-sum/0112-path-sum.cpp",
           "sha": "09355668019180d8539bc923bd53f3760c467769",
-          "lastSyncedAt": "2026-12-18T13:49:52.337Z"
+          "lastSyncedAt": "2026-12-21T09:27:48.197Z"
         }
       ]
     },
