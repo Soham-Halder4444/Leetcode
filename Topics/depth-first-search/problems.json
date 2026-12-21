@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-21T09:32:03.696Z",
+  "updatedAt": "2026-12-21T09:32:16.892Z",
   "problems": [
     {
       "frontendId": "79",
@@ -103,7 +103,7 @@
           "filename": "0101-symmetric-tree.cpp",
           "path": "0101-symmetric-tree/0101-symmetric-tree.cpp",
           "sha": "9b3d1361c47116330db73f27cb9b3d21ef701772",
-          "lastSyncedAt": "2026-12-18T13:54:23.312Z"
+          "lastSyncedAt": "2026-12-21T09:32:16.892Z"
         }
       ]
     },
