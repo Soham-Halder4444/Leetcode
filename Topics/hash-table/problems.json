@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T09:31:07.704Z",
+  "updatedAt": "2026-12-21T09:32:35.441Z",
   "problems": [
     {
       "frontendId": "1",
@@ -643,7 +643,7 @@
           "filename": "0987-vertical-order-traversal-of-a-binary-tree.cpp",
           "path": "0987-vertical-order-traversal-of-a-binary-tree/0987-vertical-order-traversal-of-a-binary-tree.cpp",
           "sha": "8e8026d25634189944ab7ef65416090611a9e1ae",
-          "lastSyncedAt": "2026-12-18T13:54:45.423Z"
+          "lastSyncedAt": "2026-12-21T09:32:35.441Z"
         }
       ]
     },
