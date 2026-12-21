@@ -5,7 +5,7 @@
     "name": "Quickselect",
     "tagId": "61069"
   },
-  "updatedAt": "2026-12-21T09:35:07.206Z",
+  "updatedAt": "2026-12-21T09:52:24.675Z",
   "problems": [
     {
       "frontendId": "215",
@@ -23,7 +23,7 @@
           "filename": "0215-kth-largest-element-in-an-array.cpp",
           "path": "0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.cpp",
           "sha": "f0921be2acb8ebe94e50e8c143b4fd973ab0fb04",
-          "lastSyncedAt": "2026-12-18T14:14:44.750Z"
+          "lastSyncedAt": "2026-12-21T09:52:24.675Z"
         }
       ]
     },
