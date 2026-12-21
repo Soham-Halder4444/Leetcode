@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:35:58.306Z",
+  "updatedAt": "2026-12-21T09:36:09.986Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1263,7 +1263,7 @@
           "filename": "0621-task-scheduler.cpp",
           "path": "0621-task-scheduler/0621-task-scheduler.cpp",
           "sha": "dd9565cc9fd99d590d392ac30cea8dce6509d39f",
-          "lastSyncedAt": "2026-12-18T13:58:39.220Z"
+          "lastSyncedAt": "2026-12-21T09:36:09.986Z"
         }
       ]
     },
