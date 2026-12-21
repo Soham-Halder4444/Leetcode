@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-21T09:48:40.512Z",
+  "updatedAt": "2026-12-21T09:51:08.560Z",
   "problems": [
     {
       "frontendId": "410",
@@ -43,7 +43,7 @@
           "filename": "0560-subarray-sum-equals-k.cpp",
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp",
           "sha": "c26fafd3db1af2a6f259bc76b1450de99d465954",
-          "lastSyncedAt": "2026-12-18T14:13:26.435Z"
+          "lastSyncedAt": "2026-12-21T09:51:08.560Z"
         }
       ]
     },
