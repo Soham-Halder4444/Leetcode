@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-21T09:29:27.012Z",
+  "updatedAt": "2026-12-21T09:29:35.415Z",
   "problems": [
     {
       "frontendId": "20",
@@ -103,7 +103,7 @@
           "filename": "0114-flatten-binary-tree-to-linked-list.cpp",
           "path": "0114-flatten-binary-tree-to-linked-list/0114-flatten-binary-tree-to-linked-list.cpp",
           "sha": "5efc0720010b5052fe162f0b076c693ba7ee3388",
-          "lastSyncedAt": "2026-12-18T13:51:38.884Z"
+          "lastSyncedAt": "2026-12-21T09:29:35.415Z"
         }
       ]
     },
