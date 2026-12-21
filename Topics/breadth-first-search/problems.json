@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-21T09:24:58.944Z",
+  "updatedAt": "2026-12-21T09:25:09.194Z",
   "problems": [
     {
       "frontendId": "100",
@@ -483,7 +483,7 @@
           "filename": "0802-find-eventual-safe-states.cpp",
           "path": "0802-find-eventual-safe-states/0802-find-eventual-safe-states.cpp",
           "sha": "3c3842af43399d0ce59d21a26511384e2b254750",
-          "lastSyncedAt": "2026-12-18T13:47:28.351Z"
+          "lastSyncedAt": "2026-12-21T09:25:09.194Z"
         }
       ]
     },
