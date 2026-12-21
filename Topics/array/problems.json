@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T09:40:34.788Z",
+  "updatedAt": "2026-12-21T09:40:56.299Z",
   "problems": [
     {
       "frontendId": "1",
@@ -243,7 +243,7 @@
           "filename": "0037-sudoku-solver.cpp",
           "path": "0037-sudoku-solver/0037-sudoku-solver.cpp",
           "sha": "18af42de9dee64d11d211dd6c5328db98b293096",
-          "lastSyncedAt": "2026-12-18T14:03:32.985Z"
+          "lastSyncedAt": "2026-12-21T09:40:56.299Z"
         }
       ]
     },
