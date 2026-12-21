@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T09:46:41.324Z",
+  "updatedAt": "2026-12-21T09:46:51.019Z",
   "problems": [
     {
       "frontendId": "3",
@@ -83,7 +83,7 @@
           "filename": "0008-string-to-integer-atoi.cpp",
           "path": "0008-string-to-integer-atoi/0008-string-to-integer-atoi.cpp",
           "sha": "b49bfb30f2a120e165ec40518f710fad41063992",
-          "lastSyncedAt": "2026-12-18T14:09:25.256Z"
+          "lastSyncedAt": "2026-12-21T09:46:51.019Z"
         }
       ]
     },
