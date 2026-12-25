@@ -17,7 +17,7 @@ This repository contains my solutions to problems covering:
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 250 | 92 | 136 | 22 |
+| 251 | 92 | 136 | 23 |
 
 ## Activity
 
@@ -40,13 +40,13 @@ This repository contains my solutions to problems covering:
 | 2026-11-16 | 3 |
 | 2026-12-18 | 4 |
 | 2026-12-21 | 1 |
-| 2026-12-25 | 1 |
+| 2026-12-25 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 98 | 39% |
+| Array | 99 | 39% |
 | Database | 50 | 20% |
 | Depth-First Search | 40 | 16% |
 | Hash Table | 37 | 15% |
@@ -54,7 +54,7 @@ This repository contains my solutions to problems covering:
 | Tree | 33 | 13% |
 | Breadth-First Search | 32 | 13% |
 | String | 31 | 12% |
-| Dynamic Programming | 24 | 10% |
+| Dynamic Programming | 25 | 10% |
 | Stack | 23 | 9% |
 
 ## Topics
@@ -62,7 +62,7 @@ This repository contains my solutions to problems covering:
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 99 |
+| [Array](Topics/array/) | 100 |
 | [Backtracking](Topics/backtracking/) | 10 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Biconnected Component](Topics/biconnected-component/) | 1 |
@@ -91,7 +91,7 @@ This repository contains my solutions to problems covering:
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 12 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
