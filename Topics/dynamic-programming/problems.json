@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T11:43:47.655Z",
+  "updatedAt": "2026-12-25T17:04:29.362Z",
   "problems": [
     {
       "frontendId": "5",
@@ -224,6 +224,26 @@
           "path": "0122-best-time-to-buy-and-sell-stock-ii/0122-best-time-to-buy-and-sell-stock-ii.cpp",
           "sha": "de16435e1f00412e19433c62c12b36198c6d22f4",
           "lastSyncedAt": "2026-12-21T11:43:47.655Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "123",
+      "title": "Best Time to Buy and Sell Stock III",
+      "slug": "best-time-to-buy-and-sell-stock-iii",
+      "problemName": "0123-best-time-to-buy-and-sell-stock-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/",
+      "folderPath": "0123-best-time-to-buy-and-sell-stock-iii/",
+      "readmePath": "0123-best-time-to-buy-and-sell-stock-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0123-best-time-to-buy-and-sell-stock-iii.cpp",
+          "path": "0123-best-time-to-buy-and-sell-stock-iii/0123-best-time-to-buy-and-sell-stock-iii.cpp",
+          "sha": "5777a3ea83ced6127d766aa597ac7600673f4528",
+          "lastSyncedAt": "2026-12-25T17:04:29.362Z"
         }
       ]
     },
