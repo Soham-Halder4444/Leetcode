@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T17:45:57.307Z",
+  "updatedAt": "2026-12-25T18:26:19.600Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1304,6 +1304,26 @@
           "path": "0621-task-scheduler/0621-task-scheduler.cpp",
           "sha": "dd9565cc9fd99d590d392ac30cea8dce6509d39f",
           "lastSyncedAt": "2026-12-21T09:36:09.986Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "714",
+      "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+      "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+      "problemName": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+      "folderPath": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee/",
+      "readmePath": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee.cpp",
+          "path": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee/0714-best-time-to-buy-and-sell-stock-with-transaction-fee.cpp",
+          "sha": "5059a87b93465d6af26ce35c8cc7321c86ed5e57",
+          "lastSyncedAt": "2026-12-25T18:26:19.600Z"
         }
       ]
     },
