@@ -17,7 +17,7 @@ This repository contains my solutions to problems covering:
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 251 | 92 | 136 | 23 |
+| 252 | 92 | 137 | 23 |
 
 ## Activity
 
@@ -40,13 +40,13 @@ This repository contains my solutions to problems covering:
 | 2026-11-16 | 3 |
 | 2026-12-18 | 4 |
 | 2026-12-21 | 1 |
-| 2026-12-25 | 2 |
+| 2026-12-25 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 99 | 39% |
+| Array | 100 | 40% |
 | Database | 50 | 20% |
 | Depth-First Search | 40 | 16% |
 | Hash Table | 37 | 15% |
@@ -54,7 +54,7 @@ This repository contains my solutions to problems covering:
 | Tree | 33 | 13% |
 | Breadth-First Search | 32 | 13% |
 | String | 31 | 12% |
-| Dynamic Programming | 25 | 10% |
+| Dynamic Programming | 26 | 10% |
 | Stack | 23 | 9% |
 
 ## Topics
@@ -62,7 +62,7 @@ This repository contains my solutions to problems covering:
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 100 |
+| [Array](Topics/array/) | 102 |
 | [Backtracking](Topics/backtracking/) | 10 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Biconnected Component](Topics/biconnected-component/) | 1 |
@@ -91,13 +91,13 @@ This repository contains my solutions to problems covering:
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 12 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 28 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 12 |
-| [Greedy](Topics/greedy/) | 10 |
+| [Greedy](Topics/greedy/) | 11 |
 | [Hash Table](Topics/hash-table/) | 37 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 12 |
 | [Iterator](Topics/iterator/) | 1 |
