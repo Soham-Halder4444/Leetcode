@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-25T18:26:19.600Z",
+  "updatedAt": "2026-12-25T18:35:39.452Z",
   "problems": [
     {
       "frontendId": "122",
@@ -143,7 +143,7 @@
           "filename": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee.cpp",
           "path": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee/0714-best-time-to-buy-and-sell-stock-with-transaction-fee.cpp",
           "sha": "5059a87b93465d6af26ce35c8cc7321c86ed5e57",
-          "lastSyncedAt": "2026-12-25T18:26:19.600Z"
+          "lastSyncedAt": "2026-12-25T18:35:39.452Z"
         }
       ]
     },
