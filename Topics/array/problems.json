@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T18:34:56.357Z",
+  "updatedAt": "2026-12-25T18:35:20.306Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1103,7 +1103,7 @@
           "filename": "0309-best-time-to-buy-and-sell-stock-with-cooldown.cpp",
           "path": "0309-best-time-to-buy-and-sell-stock-with-cooldown/0309-best-time-to-buy-and-sell-stock-with-cooldown.cpp",
           "sha": "77da9fa4dfaaabbc1c0dfea3ad1baac55a9cf739",
-          "lastSyncedAt": "2026-12-25T18:34:56.357Z"
+          "lastSyncedAt": "2026-12-25T18:35:20.306Z"
         }
       ]
     },
