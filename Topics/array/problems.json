@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T14:33:49.374Z",
+  "updatedAt": "2027-01-01T14:57:35.807Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1724,6 +1724,26 @@
           "path": "1020-number-of-enclaves/1020-number-of-enclaves.cpp",
           "sha": "9fc3aaa079a8a9018480ddd88118d19b94717976",
           "lastSyncedAt": "2026-12-21T09:26:22.807Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1046",
+      "title": "Last Stone Weight",
+      "slug": "last-stone-weight",
+      "problemName": "1046-last-stone-weight",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight/",
+      "folderPath": "1046-last-stone-weight/",
+      "readmePath": "1046-last-stone-weight/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1046-last-stone-weight.cpp",
+          "path": "1046-last-stone-weight/1046-last-stone-weight.cpp",
+          "sha": "367c644f96783ef8400a12a6eec8457c30d2efaf",
+          "lastSyncedAt": "2027-01-01T14:57:35.807Z"
         }
       ]
     },
