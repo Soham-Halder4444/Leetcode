@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2027-01-01T14:11:00.053Z",
+  "updatedAt": "2027-01-01T14:33:49.374Z",
   "problems": [
     {
       "frontendId": "5",
@@ -383,7 +383,7 @@
           "filename": "0416-partition-equal-subset-sum.cpp",
           "path": "0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.cpp",
           "sha": "2b4d9fc3552f7c955e68526db4422fb8adc810b4",
-          "lastSyncedAt": "2027-01-01T14:11:00.053Z"
+          "lastSyncedAt": "2027-01-01T14:33:49.374Z"
         }
       ]
     },
