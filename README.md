@@ -17,17 +17,16 @@ This repository contains my solutions to problems covering:
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 252 | 92 | 137 | 23 |
+| 253 | 92 | 138 | 23 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 37 days | 82 |
+| 1 days | 37 days | 83 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-11 | 1 |
 | 2026-10-12 | 7 |
 | 2026-10-13 | 2 |
 | 2026-11-04 | 3 |
@@ -41,12 +40,13 @@ This repository contains my solutions to problems covering:
 | 2026-12-18 | 4 |
 | 2026-12-21 | 1 |
 | 2026-12-25 | 3 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 100 | 40% |
+| Array | 101 | 40% |
 | Database | 50 | 20% |
 | Depth-First Search | 40 | 16% |
 | Hash Table | 37 | 15% |
@@ -54,15 +54,16 @@ This repository contains my solutions to problems covering:
 | Tree | 33 | 13% |
 | Breadth-First Search | 32 | 13% |
 | String | 31 | 12% |
-| Dynamic Programming | 26 | 10% |
+| Dynamic Programming | 27 | 11% |
 | Stack | 23 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
+| [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 102 |
+| [Array](Topics/array/) | 103 |
 | [Backtracking](Topics/backtracking/) | 10 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Biconnected Component](Topics/biconnected-component/) | 1 |
@@ -91,7 +92,7 @@ This repository contains my solutions to problems covering:
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 12 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 28 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 29 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
@@ -101,6 +102,7 @@ This repository contains my solutions to problems covering:
 | [Hash Table](Topics/hash-table/) | 37 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 12 |
 | [Iterator](Topics/iterator/) | 1 |
+| [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 19 |
