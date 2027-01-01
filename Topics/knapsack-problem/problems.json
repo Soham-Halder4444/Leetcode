@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "knapsack-problem",
+    "name": "Knapsack Problem",
+    "tagId": "74909"
+  },
+  "updatedAt": "2027-01-01T14:11:00.053Z",
+  "problems": [
+    {
+      "frontendId": "416",
+      "title": "Partition Equal Subset Sum",
+      "slug": "partition-equal-subset-sum",
+      "problemName": "0416-partition-equal-subset-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/",
+      "folderPath": "0416-partition-equal-subset-sum/",
+      "readmePath": "0416-partition-equal-subset-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0416-partition-equal-subset-sum.cpp",
+          "path": "0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.cpp",
+          "sha": "2b4d9fc3552f7c955e68526db4422fb8adc810b4",
+          "lastSyncedAt": "2027-01-01T14:11:00.053Z"
+        }
+      ]
+    }
+  ]
+}
