@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-21T09:52:24.675Z",
+  "updatedAt": "2027-01-01T14:57:35.807Z",
   "problems": [
     {
       "frontendId": "23",
@@ -224,6 +224,26 @@
           "path": "0787-cheapest-flights-within-k-stops/0787-cheapest-flights-within-k-stops.cpp",
           "sha": "3009e94936c4259784003a9405e3e66ec77f6fb0",
           "lastSyncedAt": "2026-12-21T09:24:05.788Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1046",
+      "title": "Last Stone Weight",
+      "slug": "last-stone-weight",
+      "problemName": "1046-last-stone-weight",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight/",
+      "folderPath": "1046-last-stone-weight/",
+      "readmePath": "1046-last-stone-weight/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1046-last-stone-weight.cpp",
+          "path": "1046-last-stone-weight/1046-last-stone-weight.cpp",
+          "sha": "367c644f96783ef8400a12a6eec8457c30d2efaf",
+          "lastSyncedAt": "2027-01-01T14:57:35.807Z"
         }
       ]
     },
