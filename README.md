@@ -17,7 +17,7 @@ This repository contains my solutions to problems covering:
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 253 | 92 | 138 | 23 |
+| 254 | 93 | 138 | 23 |
 
 ## Activity
 
@@ -40,13 +40,13 @@ This repository contains my solutions to problems covering:
 | 2026-12-18 | 4 |
 | 2026-12-21 | 1 |
 | 2026-12-25 | 3 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 101 | 40% |
+| Array | 102 | 40% |
 | Database | 50 | 20% |
 | Depth-First Search | 40 | 16% |
 | Hash Table | 37 | 15% |
@@ -63,7 +63,7 @@ This repository contains my solutions to problems covering:
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 103 |
+| [Array](Topics/array/) | 104 |
 | [Backtracking](Topics/backtracking/) | 10 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Biconnected Component](Topics/biconnected-component/) | 1 |
@@ -100,7 +100,7 @@ This repository contains my solutions to problems covering:
 | [Graph Theory](Topics/graph/) | 12 |
 | [Greedy](Topics/greedy/) | 11 |
 | [Hash Table](Topics/hash-table/) | 37 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 12 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 13 |
 | [Iterator](Topics/iterator/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
